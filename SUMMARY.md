@@ -1,25 +1,25 @@
-# Summary — Your Session Has Expired: The One-Line Version That Hurts
+# Entry summary
 
 Competition `u-azazex-your-session-has-expired-the-one-line-6bbcc24e`,
-prize $10, opens 10 Dec 2026 07:10 WIB, closes 12 Dec 2026 23:50 WIB.
-Shape: `entry.txt` + `main.ts` (Node stdlib, deterministic, exit 0).
+$10 prize, opened 10 Dec 2026 07:10 WIB, closes 12 Dec 2026 23:50 WIB.
+Deliverable shape: `entry.txt` holding the line, `main.ts` printing it
+and writing it to the output directory. Node standard library only.
 
-## Chosen entry (89 characters, one line)
+## The chosen line (89 characters)
 
 Your session has expired — and "Are you still there?" was the last thing that ever asked.
 
-## Selection
+## How it won
 
-Sixteen candidates drafted (full list + critique in BUILD_LOG.md):
-lost-work pain ("forty minutes of work, gone, because you stopped to
-think"), the perfect-paragraph variant, security irony ("logged out of
-the account you were trying to secure"), deadline punch ("Your session
-has expired, but the deadline hasn't"), seat/price and
-verification-code variants, and an ex joke (rejected as cheap). The
-winner turns the universal idle prompt "Are you still there?" into the
-last evidence anyone checked on you — the hurt is abandonment, not
-annoyance, so it lingers after the tech joke fades.
+Sixteen candidates competed (the full set and the reasoning are in
+BUILD_LOG.md). The field covered lost-work pain, security irony,
+deadline pressure, seat-and-price regret, late verification codes and
+one ex joke that was cut for being cheap. The winner reframes the
+universal idle prompt as the last evidence that anything ever checked
+on you. Its hurt is abandonment rather than annoyance, so it lingers
+after the tech joke fades — the quality the brief asked for.
 
-## Verification
+## Checks
 
-`node main.ts`: exit 0, output byte-identical to `entry.txt`.
+Running the entrypoint exits 0 and its output matches `entry.txt`
+exactly, byte for byte.

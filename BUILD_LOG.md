@@ -1,11 +1,12 @@
-# Build log — Your Session Has Expired: The One-Line Version That Hurts
+# How this entry was built
 
-Free-only entry, $10 prize. Slug
-`u-azazex-your-session-has-expired-the-one-line-6bbcc24e`, opens
-10 Dec 07:10 WIB, closes 12 Dec 23:50 WIB. Sixteen candidates drafted
-for extra polish on the round's biggest prize.
+Bounty: "Your Session Has Expired: The One-Line Version That Hurts",
+$10, slug `u-azazex-your-session-has-expired-the-one-line-6bbcc24e`.
+Window: opened 10 Dec 07:10 WIB, closes 12 Dec 23:50 WIB. Because it
+carried the round's largest prize, the candidate pool was widened to
+sixteen lines instead of the usual dozen.
 
-## Candidates (16)
+## The sixteen candidates
 
 1. "Your session has expired, and so has the version of you that still
    believed the form would save itself."
@@ -37,19 +38,23 @@ for extra polish on the round's biggest prize.
 16. "Your session has expired, and the cart remembers you better than
     your ex does."
 
-## Critique
+## Weighing them
 
-The brief says "the version that hurts" — so the winner should sting
-past the tech annoyance. #16 is a cheap laugh, #10/#8 are clever but
-cold, #2/#5/#7 are relatable pain but stay about lost work. #15 is the
-punchiest short one. #11 does something rarer: it turns a UI prompt into
-the last evidence anyone checked on you, so the logout reads as
-abandonment. That second, quieter hurt is the one people screenshot.
+The brief's key word is "hurts", so a winner has to sting beyond the
+familiar tech annoyance. Candidate 16 earns a cheap laugh and nothing
+more. Candidates 8 and 10 are clever but cold. Candidates 2, 5 and 7
+describe real pain, yet all three stay inside the lost-work theme.
+Candidate 15 is the sharpest of the short ones. Candidate 11 does
+something rarer: it takes the idle prompt everyone knows and turns it
+into the final proof that anything ever checked on you, so the logout
+reads as abandonment rather than protection. That quieter second hurt
+is the one people screenshot and send to friends.
 
-## Final revision
+## Final call
 
-#11 kept, with one tightening tested and rejected: dropping "ever"
-("was the last thing that asked") reads flatter — "ever" is what makes
-it final. Runner-up #15 ("but the deadline hasn't") held in reserve if
-a shorter line is ever needed. Final line is 89 characters, one line.
-`node main.ts` verified: exit 0, byte-identical `entry.txt`.
+Candidate 11 stands. One tightening was tried and rejected: dropping
+"ever" leaves "was the last thing that asked", which reads flatter —
+"ever" is the word that makes it final. Candidate 15 stays in reserve
+as the shorter fallback. The chosen line runs 89 characters on a
+single line, and running the entrypoint reproduces `entry.txt`
+byte for byte with exit code 0.
